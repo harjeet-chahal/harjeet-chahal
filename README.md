@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**harjeet-chahal/harjeet-chahal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 I’m currently working on building scalable full-stack systems for skin cancer classification using CNNs at Rutgers.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 I’m currently learning advanced Interpretable and Explainable AI (XAI) to make machine learning models more reliable and transparent.
+
+
+💬 Ask me about building Multi-agent AI systems, multimodal RAG pipelines, or how I’ve maintained a 1,100+ day LeetCode streak.
+
+
+📫 How to reach me: Connect with me on LinkedIn or check out my Portfolio.
+
+
+⚡ Fun fact: I placed in the top 0.15% of 1 million students in the JEE Main 2020 exam.
