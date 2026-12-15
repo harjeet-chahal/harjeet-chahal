@@ -12,4 +12,4 @@ Hi there 👋
 📫 How to reach me: Connect with me on LinkedIn or check out my Portfolio.
 
 
-⚡ Fun fact: I placed in the top 0.15% of 1 million students in the JEE Main 2020 exam.
+⚡ I placed in the top 0.13 percentile of 1 million students in the IIT JEE Main 2020 exam.
